@@ -60,7 +60,7 @@ void add_product(int *count, Item **products, char *name, int quantity, int *cap
 // Use Double Pointers only when we need to work with the address of the pointer, like to call realloc etc.
 void update_product(int target_id, Item *product, char *name, int quantity, int current_count) {
     for(int i=0; i<current_count; i++) {
-        if(product[i].id == current_count) {
+        if(product[i].id == target_id) {
             // change the values of the Item at that position
             strcpy(product[i].name, name);
             product[i].quantity = quantity;
